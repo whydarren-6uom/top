@@ -1,108 +1,15 @@
 {
   "schema_version": 1,
-  "last_attempt": "2026-12-17T18:00:53.748790+00:00",
-  "last_success": "2026-12-16T21:19:08.050550+00:00",
-  "last_complete_success": "2026-12-15T10:14:58.855979+00:00",
-  "sync_status": "failed",
+  "last_attempt": "2026-12-18T17:48:55.656628+00:00",
+  "last_success": "2026-12-18T17:48:55.656628+00:00",
+  "last_complete_success": "2026-12-18T17:48:55.656628+00:00",
+  "sync_status": "ok",
   "seed_note": "数字选择式和地域券均通过官方 CSV 严格校验后自动更新；无法识别的规则不会作未中奖判定。",
-  "errors": [
-    {
-      "source": "https://www.mizuhobank.co.jp/takarakuji/check/loto/loto6/index.html",
-      "error": "官网返回 HTTP 403，没有判定中奖与否"
-    },
-    {
-      "source": "https://www.mizuhobank.co.jp/takarakuji/check/loto/loto7/index.html",
-      "error": "官网返回 HTTP 403，没有判定中奖与否"
-    },
-    {
-      "source": "https://www.mizuhobank.co.jp/takarakuji/check/loto/miniloto/index.html",
-      "error": "官网返回 HTTP 403，没有判定中奖与否"
-    },
-    {
-      "source": "https://www.mizuhobank.co.jp/takarakuji/check/bingo/bingo5/index.html",
-      "error": "官网返回 HTTP 403，没有判定中奖与否"
-    },
-    {
-      "source": "https://www.mizuhobank.co.jp/takarakuji/check/numbers/numbers3/index.html",
-      "error": "官网返回 HTTP 403，没有判定中奖与否"
-    },
-    {
-      "source": "https://www.mizuhobank.co.jp/takarakuji/check/numbers/numbers4/index.html",
-      "error": "官网返回 HTTP 403，没有判定中奖与否"
-    },
-    {
-      "source": "https://www.mizuhobank.co.jp/takarakuji/check/tsujyo/top.html?type=zenkoku",
-      "error": "官网返回 HTTP 403，没有判定中奖与否"
-    },
-    {
-      "source": "https://www.mizuhobank.co.jp/takarakuji/check/tsujyo/top.html?type=tokyo",
-      "error": "官网返回 HTTP 403，没有判定中奖与否"
-    },
-    {
-      "source": "https://www.mizuhobank.co.jp/takarakuji/check/tsujyo/top.html?type=kct",
-      "error": "官网返回 HTTP 403，没有判定中奖与否"
-    },
-    {
-      "source": "https://www.mizuhobank.co.jp/takarakuji/check/tsujyo/top.html?type=kinki",
-      "error": "官网返回 HTTP 403，没有判定中奖与否"
-    },
-    {
-      "source": "https://www.mizuhobank.co.jp/takarakuji/check/tsujyo/top.html?type=nishinihon",
-      "error": "官网返回 HTTP 403，没有判定中奖与否"
-    },
-    {
-      "source": "https://www.mizuhobank.co.jp/takarakuji/check/tsujyo/top.html?type=chiiki",
-      "error": "官网返回 HTTP 403，没有判定中奖与否"
-    },
-    {
-      "source": "https://www.mizuhobank.co.jp/retail/takarakuji/loto/loto7/csv/loto7.csv",
-      "error": "HTTP Error 401: Unauthorized"
-    },
-    {
-      "source": "https://www.mizuhobank.co.jp/retail/takarakuji/loto/loto6/csv/loto6.csv",
-      "error": "HTTP Error 401: Unauthorized"
-    },
-    {
-      "source": "https://www.mizuhobank.co.jp/retail/takarakuji/loto/miniloto/csv/miniloto.csv",
-      "error": "HTTP Error 401: Unauthorized"
-    },
-    {
-      "source": "https://www.mizuhobank.co.jp/retail/takarakuji/bingo/bingo5/csv/bingo5.csv",
-      "error": "HTTP Error 401: Unauthorized"
-    },
-    {
-      "source": "https://www.mizuhobank.co.jp/retail/takarakuji/numbers/csv/numbers.csv",
-      "error": "HTTP Error 401: Unauthorized"
-    },
-    {
-      "source": "https://www.mizuhobank.co.jp/retail/takarakuji/tsujyo/zenkoku/csv/zenkoku.csv",
-      "error": "HTTP Error 401: Unauthorized"
-    },
-    {
-      "source": "https://www.mizuhobank.co.jp/retail/takarakuji/tsujyo/tokyo/csv/tokyo.csv",
-      "error": "HTTP Error 401: Unauthorized"
-    },
-    {
-      "source": "https://www.mizuhobank.co.jp/retail/takarakuji/tsujyo/kct/csv/kct.csv",
-      "error": "HTTP Error 401: Unauthorized"
-    },
-    {
-      "source": "https://www.mizuhobank.co.jp/retail/takarakuji/tsujyo/kinki/csv/kinki.csv",
-      "error": "HTTP Error 401: Unauthorized"
-    },
-    {
-      "source": "https://www.mizuhobank.co.jp/retail/takarakuji/tsujyo/nishinihon/csv/nishinihon.csv",
-      "error": "HTTP Error 401: Unauthorized"
-    },
-    {
-      "source": "https://www.mizuhobank.co.jp/retail/takarakuji/tsujyo/chiiki/csv/chiiki.csv",
-      "error": "HTTP Error 401: Unauthorized"
-    }
-  ],
+  "errors": [],
   "coverage": {
     "https://www.mizuhobank.co.jp/retail/takarakuji/loto/loto7/csv/loto7.csv": {
-      "last_success": "2026-12-15T10:14:58.855979+00:00",
-      "count": 0,
+      "last_success": "2026-12-18T17:48:55.656628+00:00",
+      "count": 1,
       "transport": "r.jina.ai text gateway"
     },
     "https://www.mizuhobank.co.jp/retail/takarakuji/loto/loto6/csv/A1022138.CSV": {
@@ -110,7 +17,7 @@
       "count": 1
     },
     "https://www.mizuhobank.co.jp/retail/takarakuji/loto/loto6/csv/loto6.csv": {
-      "last_success": "2026-12-15T10:14:58.855979+00:00",
+      "last_success": "2026-12-18T17:48:55.656628+00:00",
       "count": 1,
       "transport": "r.jina.ai text gateway"
     },
@@ -123,8 +30,8 @@
       "count": 1
     },
     "https://www.mizuhobank.co.jp/retail/takarakuji/loto/miniloto/csv/miniloto.csv": {
-      "last_success": "2026-12-15T10:14:58.855979+00:00",
-      "count": 0,
+      "last_success": "2026-12-18T17:48:55.656628+00:00",
+      "count": 1,
       "transport": "r.jina.ai text gateway"
     },
     "https://www.mizuhobank.co.jp/retail/takarakuji/bingo/bingo5/csv/A1040485.CSV": {
@@ -136,8 +43,8 @@
       "count": 1
     },
     "https://www.mizuhobank.co.jp/retail/takarakuji/bingo/bingo5/csv/bingo5.csv": {
-      "last_success": "2026-12-15T10:14:58.855979+00:00",
-      "count": 0,
+      "last_success": "2026-12-18T17:48:55.656628+00:00",
+      "count": 1,
       "transport": "r.jina.ai text gateway"
     },
     "https://www.mizuhobank.co.jp/retail/takarakuji/numbers/csv/A1007073.CSV": {
@@ -145,37 +52,37 @@
       "count": 2
     },
     "https://www.mizuhobank.co.jp/retail/takarakuji/numbers/csv/numbers.csv": {
-      "last_success": "2026-12-15T10:14:58.855979+00:00",
-      "count": 2,
+      "last_success": "2026-12-18T17:48:55.656628+00:00",
+      "count": 8,
       "transport": "r.jina.ai text gateway"
     },
     "https://www.mizuhobank.co.jp/retail/takarakuji/tsujyo/zenkoku/csv/zenkoku.csv": {
-      "last_success": "2026-12-15T10:14:58.855979+00:00",
+      "last_success": "2026-12-18T17:48:55.656628+00:00",
       "count": 17,
       "transport": "r.jina.ai text gateway"
     },
     "https://www.mizuhobank.co.jp/retail/takarakuji/tsujyo/tokyo/csv/tokyo.csv": {
-      "last_success": "2026-12-15T10:14:58.855979+00:00",
-      "count": 18,
+      "last_success": "2026-12-18T17:48:55.656628+00:00",
+      "count": 19,
       "transport": "r.jina.ai text gateway"
     },
     "https://www.mizuhobank.co.jp/retail/takarakuji/tsujyo/kct/csv/kct.csv": {
-      "last_success": "2026-12-15T10:14:58.855979+00:00",
-      "count": 18,
+      "last_success": "2026-12-18T17:48:55.656628+00:00",
+      "count": 19,
       "transport": "r.jina.ai text gateway"
     },
     "https://www.mizuhobank.co.jp/retail/takarakuji/tsujyo/kinki/csv/kinki.csv": {
-      "last_success": "2026-12-15T10:14:58.855979+00:00",
-      "count": 18,
+      "last_success": "2026-12-18T17:48:55.656628+00:00",
+      "count": 19,
       "transport": "r.jina.ai text gateway"
     },
     "https://www.mizuhobank.co.jp/retail/takarakuji/tsujyo/nishinihon/csv/nishinihon.csv": {
-      "last_success": "2026-12-16T21:19:08.050550+00:00",
-      "count": 18,
+      "last_success": "2026-12-18T17:48:55.656628+00:00",
+      "count": 19,
       "transport": "r.jina.ai text gateway"
     },
     "https://www.mizuhobank.co.jp/retail/takarakuji/tsujyo/chiiki/csv/chiiki.csv": {
-      "last_success": "2026-12-15T10:14:58.855979+00:00",
+      "last_success": "2026-12-18T17:48:55.656628+00:00",
       "count": 3,
       "transport": "r.jina.ai text gateway"
     },
@@ -674,6 +581,38 @@
     "https://www.mizuhobank.co.jp/retail/takarakuji/numbers/csv/A1007135.CSV": {
       "last_success": "2026-12-15T10:14:58.855979+00:00",
       "count": 2
+    },
+    "https://www.mizuhobank.co.jp/retail/takarakuji/loto/loto7/csv/A1030708.CSV": {
+      "last_success": "2026-12-18T17:48:55.656628+00:00",
+      "count": 1
+    },
+    "https://www.mizuhobank.co.jp/retail/takarakuji/loto/loto6/csv/A1022164.CSV": {
+      "last_success": "2026-12-18T17:48:55.656628+00:00",
+      "count": 1
+    },
+    "https://www.mizuhobank.co.jp/retail/takarakuji/loto/miniloto/csv/A1011417.CSV": {
+      "last_success": "2026-12-18T17:48:55.656628+00:00",
+      "count": 1
+    },
+    "https://www.mizuhobank.co.jp/retail/takarakuji/bingo/bingo5/csv/A1040501.CSV": {
+      "last_success": "2026-12-18T17:48:55.656628+00:00",
+      "count": 1
+    },
+    "https://www.mizuhobank.co.jp/retail/takarakuji/numbers/csv/A1007139.CSV": {
+      "last_success": "2026-12-18T17:48:55.656628+00:00",
+      "count": 2
+    },
+    "https://www.mizuhobank.co.jp/retail/takarakuji/numbers/csv/A1007138.CSV": {
+      "last_success": "2026-12-18T17:48:55.656628+00:00",
+      "count": 2
+    },
+    "https://www.mizuhobank.co.jp/retail/takarakuji/numbers/csv/A1007137.CSV": {
+      "last_success": "2026-12-18T17:48:55.656628+00:00",
+      "count": 2
+    },
+    "https://www.mizuhobank.co.jp/retail/takarakuji/numbers/csv/A1007136.CSV": {
+      "last_success": "2026-12-18T17:48:55.656628+00:00",
+      "count": 2
     }
   },
   "draws": [
@@ -1137,6 +1076,33 @@
       "fetched_at": "2026-12-12T06:01:53.104964+00:00"
     },
     {
+      "game": "bingo5",
+      "draw": 501,
+      "date": "2026-12-16",
+      "source": "https://www.mizuhobank.co.jp/retail/takarakuji/bingo/bingo5/csv/A1040501.CSV",
+      "prizes": {
+        "1等": 4107700,
+        "2等": 552200,
+        "3等": 40000,
+        "4等": 18600,
+        "5等": 2300,
+        "6等": 600,
+        "7等": 200
+      },
+      "numbers": [
+        5,
+        10,
+        13,
+        19,
+        24,
+        27,
+        31,
+        39
+      ],
+      "bonus": [],
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
+    },
+    {
       "game": "chiiki",
       "draw": 436,
       "date": "2025-09-05",
@@ -1436,7 +1402,7 @@
           "digits": "9"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "chiiki",
@@ -1542,7 +1508,7 @@
           "digits": "3"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "chiiki",
@@ -1648,7 +1614,7 @@
           "digits": "176"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "kct",
@@ -2286,7 +2252,7 @@
           "digits": "4"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "kct",
@@ -2408,7 +2374,7 @@
           "digits": "4683"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "kct",
@@ -2498,7 +2464,7 @@
           "digits": "5"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "kct",
@@ -2620,7 +2586,7 @@
           "digits": "7685"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "kct",
@@ -2702,7 +2668,7 @@
           "digits": "1"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "kct",
@@ -2840,7 +2806,7 @@
           "digits": "0447"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "kct",
@@ -2938,7 +2904,7 @@
           "digits": "0"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "kct",
@@ -3037,7 +3003,7 @@
           "digits": "9"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "kct",
@@ -3127,7 +3093,7 @@
           "digits": "0"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "kct",
@@ -3217,7 +3183,7 @@
           "digits": "5"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "kct",
@@ -3323,7 +3289,7 @@
           "digits": "4635"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "kct",
@@ -3429,7 +3395,7 @@
           "digits": "5"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "kct",
@@ -3551,7 +3517,7 @@
           "digits": "0260"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "kct",
@@ -3641,7 +3607,7 @@
           "digits": "8"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "kct",
@@ -3771,7 +3737,7 @@
           "digits": "5697"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "kct",
@@ -3878,7 +3844,7 @@
           "digits": "6"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "kct",
@@ -3968,7 +3934,7 @@
           "digits": "4"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "kct",
@@ -4082,7 +4048,105 @@
           "digits": "9163"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
+    },
+    {
+      "game": "kct",
+      "draw": 2730,
+      "date": "2026-12-18",
+      "name": "",
+      "source": "https://www.mizuhobank.co.jp/takarakuji/check/tsujyo/result.html?type=kct&order=2730",
+      "data_source": "https://www.mizuhobank.co.jp/retail/takarakuji/tsujyo/kct/csv/kct.csv",
+      "rules": [
+        {
+          "grade": "1等",
+          "yen": 10000000,
+          "group": "12組",
+          "number": "144679番",
+          "kind": "exact",
+          "digits": "144679",
+          "group_id": 12
+        },
+        {
+          "grade": "1等の前後賞",
+          "yen": 2500000,
+          "group": "",
+          "number": "1等の前後の番号",
+          "kind": "adjacent"
+        },
+        {
+          "grade": "1等の組違い賞",
+          "yen": 100000,
+          "group": "",
+          "number": "1等の組違い同番号",
+          "kind": "different_group"
+        },
+        {
+          "grade": "2等",
+          "yen": 300000,
+          "group": "各組共通",
+          "number": "158179番",
+          "kind": "any_group",
+          "digits": "158179"
+        },
+        {
+          "grade": "2等",
+          "yen": 300000,
+          "group": "各組共通",
+          "number": "118135番",
+          "kind": "any_group",
+          "digits": "118135"
+        },
+        {
+          "grade": "3等",
+          "yen": 30000,
+          "group": "下4ケタ",
+          "number": "8332番",
+          "kind": "suffix",
+          "digits": "8332"
+        },
+        {
+          "grade": "3等",
+          "yen": 30000,
+          "group": "下4ケタ",
+          "number": "7503番",
+          "kind": "suffix",
+          "digits": "7503"
+        },
+        {
+          "grade": "3等",
+          "yen": 30000,
+          "group": "下4ケタ",
+          "number": "9878番",
+          "kind": "suffix",
+          "digits": "9878"
+        },
+        {
+          "grade": "4等",
+          "yen": 5000,
+          "group": "下3ケタ",
+          "number": "199番",
+          "kind": "suffix",
+          "digits": "199"
+        },
+        {
+          "grade": "5等",
+          "yen": 1000,
+          "group": "下2ケタ",
+          "number": "34番",
+          "kind": "suffix",
+          "digits": "34"
+        },
+        {
+          "grade": "6等",
+          "yen": 100,
+          "group": "下1ケタ",
+          "number": "6番",
+          "kind": "suffix",
+          "digits": "6"
+        }
+      ],
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "kinki",
@@ -4600,7 +4664,7 @@
           "digits": "5"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "kinki",
@@ -4706,7 +4770,7 @@
           "digits": "2859"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "kinki",
@@ -4788,7 +4852,7 @@
           "digits": "2"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "kinki",
@@ -4886,7 +4950,7 @@
           "digits": "1355"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "kinki",
@@ -4960,7 +5024,7 @@
           "digits": "3"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "kinki",
@@ -5082,7 +5146,7 @@
           "digits": "5618"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "kinki",
@@ -5156,7 +5220,7 @@
           "digits": "8"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "kinki",
@@ -5239,7 +5303,7 @@
           "digits": "9"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "kinki",
@@ -5313,7 +5377,7 @@
           "digits": "0"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "kinki",
@@ -5387,7 +5451,7 @@
           "digits": "9"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "kinki",
@@ -5461,7 +5525,7 @@
           "digits": "9528"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "kinki",
@@ -5543,7 +5607,7 @@
           "digits": "7"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "kinki",
@@ -5649,7 +5713,7 @@
           "digits": "1623"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "kinki",
@@ -5723,7 +5787,7 @@
           "digits": "8"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "kinki",
@@ -5829,7 +5893,7 @@
           "digits": "8850"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "kinki",
@@ -5912,7 +5976,7 @@
           "digits": "9"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "kinki",
@@ -5994,7 +6058,7 @@
           "digits": "6"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "kinki",
@@ -6092,7 +6156,97 @@
           "digits": "2215"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
+    },
+    {
+      "game": "kinki",
+      "draw": 2852,
+      "date": "2026-12-18",
+      "name": "",
+      "source": "https://www.mizuhobank.co.jp/takarakuji/check/tsujyo/result.html?type=kinki&order=2852",
+      "data_source": "https://www.mizuhobank.co.jp/retail/takarakuji/tsujyo/kinki/csv/kinki.csv",
+      "rules": [
+        {
+          "grade": "1等",
+          "yen": 10000000,
+          "group": "05組",
+          "number": "177028番",
+          "kind": "exact",
+          "digits": "177028",
+          "group_id": 5
+        },
+        {
+          "grade": "1等の前後賞",
+          "yen": 2500000,
+          "group": "",
+          "number": "1等の前後の番号",
+          "kind": "adjacent"
+        },
+        {
+          "grade": "1等の組違い賞",
+          "yen": 100000,
+          "group": "",
+          "number": "1等の組違い同番号",
+          "kind": "different_group"
+        },
+        {
+          "grade": "2等",
+          "yen": 300000,
+          "group": "各組共通",
+          "number": "131337番",
+          "kind": "any_group",
+          "digits": "131337"
+        },
+        {
+          "grade": "2等",
+          "yen": 300000,
+          "group": "各組共通",
+          "number": "155385番",
+          "kind": "any_group",
+          "digits": "155385"
+        },
+        {
+          "grade": "3等",
+          "yen": 30000,
+          "group": "下4ケタ",
+          "number": "8474番",
+          "kind": "suffix",
+          "digits": "8474"
+        },
+        {
+          "grade": "3等",
+          "yen": 30000,
+          "group": "下4ケタ",
+          "number": "5871番",
+          "kind": "suffix",
+          "digits": "5871"
+        },
+        {
+          "grade": "4等",
+          "yen": 5000,
+          "group": "下3ケタ",
+          "number": "347番",
+          "kind": "suffix",
+          "digits": "347"
+        },
+        {
+          "grade": "5等",
+          "yen": 1000,
+          "group": "下2ケタ",
+          "number": "86番",
+          "kind": "suffix",
+          "digits": "86"
+        },
+        {
+          "grade": "6等",
+          "yen": 100,
+          "group": "下1ケタ",
+          "number": "0番",
+          "kind": "suffix",
+          "digits": "0"
+        }
+      ],
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "loto6",
@@ -6845,6 +6999,31 @@
       "fetched_at": "2026-12-15T10:14:58.855979+00:00"
     },
     {
+      "game": "loto6",
+      "draw": 2164,
+      "date": "2026-12-17",
+      "source": "https://www.mizuhobank.co.jp/retail/takarakuji/loto/loto6/csv/A1022164.CSV",
+      "prizes": {
+        "1等": 81085300,
+        "2等": 8108800,
+        "3等": 480500,
+        "4等": 8900,
+        "5等": 1000
+      },
+      "numbers": [
+        1,
+        22,
+        27,
+        28,
+        29,
+        35
+      ],
+      "bonus": [
+        11
+      ],
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
+    },
+    {
       "game": "loto7",
       "draw": 689,
       "date": "2026-08-07",
@@ -7377,6 +7556,34 @@
       "fetched_at": "2026-12-12T06:01:53.104964+00:00"
     },
     {
+      "game": "loto7",
+      "draw": 708,
+      "date": "2026-12-18",
+      "source": "https://www.mizuhobank.co.jp/retail/takarakuji/loto/loto7/csv/A1030708.CSV",
+      "prizes": {
+        "1等": null,
+        "2等": 8640900,
+        "3等": 426500,
+        "4等": 5800,
+        "5等": 1300,
+        "6等": 900
+      },
+      "numbers": [
+        2,
+        9,
+        12,
+        23,
+        26,
+        29,
+        36
+      ],
+      "bonus": [
+        1,
+        10
+      ],
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
+    },
+    {
       "game": "miniloto",
       "draw": 1400,
       "date": "2026-08-18",
@@ -7766,6 +7973,29 @@
         20
       ],
       "fetched_at": "2026-12-08T23:43:00.756661+00:00"
+    },
+    {
+      "game": "miniloto",
+      "draw": 1417,
+      "date": "2026-12-15",
+      "source": "https://www.mizuhobank.co.jp/retail/takarakuji/loto/miniloto/csv/A1011417.CSV",
+      "prizes": {
+        "1等": 9063900,
+        "2等": 186000,
+        "3等": 12300,
+        "4等": 1100
+      },
+      "numbers": [
+        4,
+        9,
+        21,
+        22,
+        25
+      ],
+      "bonus": [
+        28
+      ],
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "nishinihon",
@@ -8331,7 +8561,7 @@
           "digits": "5"
         }
       ],
-      "fetched_at": "2026-12-16T21:19:08.050550+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "nishinihon",
@@ -8461,7 +8691,7 @@
           "digits": "6623"
         }
       ],
-      "fetched_at": "2026-12-16T21:19:08.050550+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "nishinihon",
@@ -8551,7 +8781,7 @@
           "digits": "9"
         }
       ],
-      "fetched_at": "2026-12-16T21:19:08.050550+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "nishinihon",
@@ -8665,7 +8895,7 @@
           "digits": "4550"
         }
       ],
-      "fetched_at": "2026-12-16T21:19:08.050550+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "nishinihon",
@@ -8747,7 +8977,7 @@
           "digits": "0"
         }
       ],
-      "fetched_at": "2026-12-16T21:19:08.050550+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "nishinihon",
@@ -8869,7 +9099,7 @@
           "digits": "7513"
         }
       ],
-      "fetched_at": "2026-12-16T21:19:08.050550+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "nishinihon",
@@ -8951,7 +9181,7 @@
           "digits": "1"
         }
       ],
-      "fetched_at": "2026-12-16T21:19:08.050550+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "nishinihon",
@@ -9042,7 +9272,7 @@
           "digits": "2"
         }
       ],
-      "fetched_at": "2026-12-16T21:19:08.050550+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "nishinihon",
@@ -9124,7 +9354,7 @@
           "digits": "4"
         }
       ],
-      "fetched_at": "2026-12-16T21:19:08.050550+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "nishinihon",
@@ -9206,7 +9436,7 @@
           "digits": "0"
         }
       ],
-      "fetched_at": "2026-12-16T21:19:08.050550+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "nishinihon",
@@ -9296,7 +9526,7 @@
           "digits": "5432"
         }
       ],
-      "fetched_at": "2026-12-16T21:19:08.050550+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "nishinihon",
@@ -9402,7 +9632,7 @@
           "digits": "4"
         }
       ],
-      "fetched_at": "2026-12-16T21:19:08.050550+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "nishinihon",
@@ -9500,7 +9730,7 @@
           "digits": "6178"
         }
       ],
-      "fetched_at": "2026-12-16T21:19:08.050550+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "nishinihon",
@@ -9582,7 +9812,7 @@
           "digits": "1"
         }
       ],
-      "fetched_at": "2026-12-16T21:19:08.050550+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "nishinihon",
@@ -9696,7 +9926,7 @@
           "digits": "4877"
         }
       ],
-      "fetched_at": "2026-12-16T21:19:08.050550+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "nishinihon",
@@ -9779,7 +10009,7 @@
           "digits": "0"
         }
       ],
-      "fetched_at": "2026-12-16T21:19:08.050550+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "nishinihon",
@@ -9869,7 +10099,7 @@
           "digits": "6"
         }
       ],
-      "fetched_at": "2026-12-16T21:19:08.050550+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "nishinihon",
@@ -9975,7 +10205,97 @@
           "digits": "5061"
         }
       ],
-      "fetched_at": "2026-12-16T21:19:08.050550+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
+    },
+    {
+      "game": "nishinihon",
+      "draw": 2538,
+      "date": "2026-12-18",
+      "name": "",
+      "source": "https://www.mizuhobank.co.jp/takarakuji/check/tsujyo/result.html?type=nishinihon&order=2538",
+      "data_source": "https://www.mizuhobank.co.jp/retail/takarakuji/tsujyo/nishinihon/csv/nishinihon.csv",
+      "rules": [
+        {
+          "grade": "1等",
+          "yen": 10000000,
+          "group": "34組",
+          "number": "143410番",
+          "kind": "exact",
+          "digits": "143410",
+          "group_id": 34
+        },
+        {
+          "grade": "1等の前後賞",
+          "yen": 2500000,
+          "group": "",
+          "number": "1等の前後の番号",
+          "kind": "adjacent"
+        },
+        {
+          "grade": "1等の組違い賞",
+          "yen": 100000,
+          "group": "",
+          "number": "1等の組違い同番号",
+          "kind": "different_group"
+        },
+        {
+          "grade": "2等",
+          "yen": 300000,
+          "group": "各組共通",
+          "number": "146028番",
+          "kind": "any_group",
+          "digits": "146028"
+        },
+        {
+          "grade": "2等",
+          "yen": 300000,
+          "group": "各組共通",
+          "number": "191032番",
+          "kind": "any_group",
+          "digits": "191032"
+        },
+        {
+          "grade": "3等",
+          "yen": 30000,
+          "group": "下4ケタ",
+          "number": "2364番",
+          "kind": "suffix",
+          "digits": "2364"
+        },
+        {
+          "grade": "3等",
+          "yen": 30000,
+          "group": "下4ケタ",
+          "number": "3278番",
+          "kind": "suffix",
+          "digits": "3278"
+        },
+        {
+          "grade": "4等",
+          "yen": 5000,
+          "group": "下3ケタ",
+          "number": "796番",
+          "kind": "suffix",
+          "digits": "796"
+        },
+        {
+          "grade": "5等",
+          "yen": 1000,
+          "group": "下2ケタ",
+          "number": "83番",
+          "kind": "suffix",
+          "digits": "83"
+        },
+        {
+          "grade": "6等",
+          "yen": 100,
+          "group": "下1ケタ",
+          "number": "6番",
+          "kind": "suffix",
+          "digits": "6"
+        }
+      ],
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "numbers3",
@@ -11103,6 +11423,66 @@
       "fetched_at": "2026-12-15T10:14:58.855979+00:00"
     },
     {
+      "game": "numbers3",
+      "draw": 7136,
+      "date": "2026-12-15",
+      "source": "https://www.mizuhobank.co.jp/retail/takarakuji/numbers/csv/A1007136.CSV",
+      "prizes": {
+        "straight": 78600,
+        "box": 26200,
+        "set_straight": 52400,
+        "set_box": 13100,
+        "mini": 7800
+      },
+      "number": "606",
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
+    },
+    {
+      "game": "numbers3",
+      "draw": 7137,
+      "date": "2026-12-16",
+      "source": "https://www.mizuhobank.co.jp/retail/takarakuji/numbers/csv/A1007137.CSV",
+      "prizes": {
+        "straight": 84200,
+        "box": 14000,
+        "set_straight": 49100,
+        "set_box": 7000,
+        "mini": 8400
+      },
+      "number": "183",
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
+    },
+    {
+      "game": "numbers3",
+      "draw": 7138,
+      "date": "2026-12-17",
+      "source": "https://www.mizuhobank.co.jp/retail/takarakuji/numbers/csv/A1007138.CSV",
+      "prizes": {
+        "straight": 95800,
+        "box": 15900,
+        "set_straight": 55800,
+        "set_box": 7900,
+        "mini": 9500
+      },
+      "number": "019",
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
+    },
+    {
+      "game": "numbers3",
+      "draw": 7139,
+      "date": "2026-12-18",
+      "source": "https://www.mizuhobank.co.jp/retail/takarakuji/numbers/csv/A1007139.CSV",
+      "prizes": {
+        "straight": 77500,
+        "box": 12900,
+        "set_straight": 45200,
+        "set_box": 6400,
+        "mini": 7700
+      },
+      "number": "689",
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
+    },
+    {
       "game": "numbers4",
       "draw": 7061,
       "date": "2026-09-01",
@@ -12153,6 +12533,62 @@
       "fetched_at": "2026-12-15T10:14:58.855979+00:00"
     },
     {
+      "game": "numbers4",
+      "draw": 7136,
+      "date": "2026-12-15",
+      "source": "https://www.mizuhobank.co.jp/retail/takarakuji/numbers/csv/A1007136.CSV",
+      "prizes": {
+        "straight": 737300,
+        "box": 30700,
+        "set_straight": 384000,
+        "set_box": 15300
+      },
+      "number": "6102",
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
+    },
+    {
+      "game": "numbers4",
+      "draw": 7137,
+      "date": "2026-12-16",
+      "source": "https://www.mizuhobank.co.jp/retail/takarakuji/numbers/csv/A1007137.CSV",
+      "prizes": {
+        "straight": 1045700,
+        "box": 87100,
+        "set_straight": 566400,
+        "set_box": 43500
+      },
+      "number": "4490",
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
+    },
+    {
+      "game": "numbers4",
+      "draw": 7138,
+      "date": "2026-12-17",
+      "source": "https://www.mizuhobank.co.jp/retail/takarakuji/numbers/csv/A1007138.CSV",
+      "prizes": {
+        "straight": 794400,
+        "box": 66200,
+        "set_straight": 430300,
+        "set_box": 33100
+      },
+      "number": "7147",
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
+    },
+    {
+      "game": "numbers4",
+      "draw": 7139,
+      "date": "2026-12-18",
+      "source": "https://www.mizuhobank.co.jp/retail/takarakuji/numbers/csv/A1007139.CSV",
+      "prizes": {
+        "straight": 927900,
+        "box": 231900,
+        "set_straight": 579900,
+        "set_box": 115900
+      },
+      "number": "3339",
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
+    },
+    {
       "game": "tokyo",
       "draw": 2629,
       "date": "2025-08-29",
@@ -12700,7 +13136,7 @@
           "digits": "3"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "tokyo",
@@ -12806,7 +13242,7 @@
           "digits": "9934"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "tokyo",
@@ -12880,7 +13316,7 @@
           "digits": "6"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "tokyo",
@@ -12986,7 +13422,7 @@
           "digits": "4855"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "tokyo",
@@ -13060,7 +13496,7 @@
           "digits": "2"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "tokyo",
@@ -13190,7 +13626,7 @@
           "digits": "3967"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "tokyo",
@@ -13272,7 +13708,7 @@
           "digits": "1"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "tokyo",
@@ -13355,7 +13791,7 @@
           "digits": "1"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "tokyo",
@@ -13429,7 +13865,7 @@
           "digits": "0"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "tokyo",
@@ -13503,7 +13939,7 @@
           "digits": "6"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "tokyo",
@@ -13585,7 +14021,7 @@
           "digits": "1123"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "tokyo",
@@ -13675,7 +14111,7 @@
           "digits": "7"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "tokyo",
@@ -13773,7 +14209,7 @@
           "digits": "2608"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "tokyo",
@@ -13847,7 +14283,7 @@
           "digits": "5"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "tokyo",
@@ -13961,7 +14397,7 @@
           "digits": "9139"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "tokyo",
@@ -14044,7 +14480,7 @@
           "digits": "7"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "tokyo",
@@ -14118,7 +14554,7 @@
           "digits": "5"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "tokyo",
@@ -14208,7 +14644,97 @@
           "digits": "2644"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
+    },
+    {
+      "game": "tokyo",
+      "draw": 2668,
+      "date": "2026-12-18",
+      "name": "",
+      "source": "https://www.mizuhobank.co.jp/takarakuji/check/tsujyo/result.html?type=tokyo&order=2668",
+      "data_source": "https://www.mizuhobank.co.jp/retail/takarakuji/tsujyo/tokyo/csv/tokyo.csv",
+      "rules": [
+        {
+          "grade": "1等",
+          "yen": 10000000,
+          "group": "14組",
+          "number": "138089番",
+          "kind": "exact",
+          "digits": "138089",
+          "group_id": 14
+        },
+        {
+          "grade": "1等の前後賞",
+          "yen": 2500000,
+          "group": "",
+          "number": "1等の前後の番号",
+          "kind": "adjacent"
+        },
+        {
+          "grade": "1等の組違い賞",
+          "yen": 100000,
+          "group": "",
+          "number": "1等の組違い同番号",
+          "kind": "different_group"
+        },
+        {
+          "grade": "2等",
+          "yen": 300000,
+          "group": "各組共通",
+          "number": "126147番",
+          "kind": "any_group",
+          "digits": "126147"
+        },
+        {
+          "grade": "2等",
+          "yen": 300000,
+          "group": "各組共通",
+          "number": "103776番",
+          "kind": "any_group",
+          "digits": "103776"
+        },
+        {
+          "grade": "3等",
+          "yen": 30000,
+          "group": "下4ケタ",
+          "number": "9711番",
+          "kind": "suffix",
+          "digits": "9711"
+        },
+        {
+          "grade": "3等",
+          "yen": 30000,
+          "group": "下4ケタ",
+          "number": "7002番",
+          "kind": "suffix",
+          "digits": "7002"
+        },
+        {
+          "grade": "4等",
+          "yen": 5000,
+          "group": "下3ケタ",
+          "number": "182番",
+          "kind": "suffix",
+          "digits": "182"
+        },
+        {
+          "grade": "5等",
+          "yen": 1000,
+          "group": "下2ケタ",
+          "number": "83番",
+          "kind": "suffix",
+          "digits": "83"
+        },
+        {
+          "grade": "6等",
+          "yen": 100,
+          "group": "下1ケタ",
+          "number": "6番",
+          "kind": "suffix",
+          "digits": "6"
+        }
+      ],
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "zenkoku",
@@ -14611,7 +15137,7 @@
           "digits": "0"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "zenkoku",
@@ -14711,7 +15237,7 @@
           "digits": "3"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "zenkoku",
@@ -14819,7 +15345,7 @@
           "digits": "1"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "zenkoku",
@@ -14951,7 +15477,7 @@
           "digits": "1"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "zenkoku",
@@ -15086,7 +15612,7 @@
           "digits": "6"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "zenkoku",
@@ -15216,7 +15742,7 @@
           "digits": "0180"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "zenkoku",
@@ -15335,7 +15861,7 @@
           "digits": "7"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "zenkoku",
@@ -15471,7 +15997,7 @@
           "digits": "9"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "zenkoku",
@@ -15603,7 +16129,7 @@
           "digits": "4"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "zenkoku",
@@ -15671,7 +16197,7 @@
           "digits": "6"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "zenkoku",
@@ -15738,7 +16264,7 @@
           "digits": "1"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "zenkoku",
@@ -15797,7 +16323,7 @@
           "digits": "4"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "zenkoku",
@@ -15903,7 +16429,7 @@
           "digits": "0956"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "zenkoku",
@@ -16043,7 +16569,7 @@
           "digits": "1"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "zenkoku",
@@ -16136,7 +16662,7 @@
           "digits": "2"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "zenkoku",
@@ -16229,7 +16755,7 @@
           "digits": "1"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     },
     {
       "game": "zenkoku",
@@ -16352,7 +16878,7 @@
           "digits": "5811"
         }
       ],
-      "fetched_at": "2026-12-15T10:14:58.855979+00:00"
+      "fetched_at": "2026-12-18T17:48:55.656628+00:00"
     }
   ]
 }
