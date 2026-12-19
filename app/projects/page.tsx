@@ -10,7 +10,7 @@ import PageHeading from "../components/shared/PageHeading";
 
 export const metadata: Metadata = {
   title: "Projects | Darren Wang",
-  metadataBase: new URL("https://dar.wang/projects"),
+  alternates: { canonical: "/projects" },
   description: "Explore projects built by Darren Wang",
   openGraph: {
     title: "Projects | Darren Wang",

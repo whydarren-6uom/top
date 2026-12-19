@@ -11,7 +11,7 @@ import RefLink from "../components/shared/RefLink";
 
 export const metadata: Metadata = {
   title: "About | Darren Wang",
-  metadataBase: new URL("https://dar.wang/about"),
+  alternates: { canonical: "/about" },
   description:
     "Learn more about my skills, experience and technical background",
   openGraph: {
