@@ -5,6 +5,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: "https://dar.wang/" },
     { url: "https://dar.wang/about" },
     { url: "https://dar.wang/projects" },
-    { url: "https://dar.wang/takarakuji" },
   ];
 }
