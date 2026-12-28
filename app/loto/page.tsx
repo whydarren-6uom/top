@@ -4,7 +4,7 @@ import TakarakujiChecker from "@/src/takarakuji/TakarakujiChecker";
 export const metadata: Metadata = {
   title: "Loto",
   description: "A browser-local checker for published Japan lottery results.",
-  alternates: { canonical: "/takarakuji" },
+  alternates: { canonical: "/loto" },
   robots: { index: false },
 };
 

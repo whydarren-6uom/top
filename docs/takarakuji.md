@@ -1,6 +1,6 @@
 # Takarakuji result checker
 
-The checker is served at `/takarakuji`. Ticket values are checked in the browser against the static, validated snapshot at `public/takarakuji/results.json`; ticket numbers are not submitted to the application or the synchronization workflow.
+The checker is served at `/loto`. Ticket values are checked in the browser against the static, validated snapshot at `public/takarakuji/results.json`; ticket numbers are not submitted to the application or the synchronization workflow.
 
 ## Data refresh
 
